@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<title>AI Chatbot - VETA Kipawa ICT</title>
+<style>
+body { font-family: Arial; margin: 20px; background-color: #f2f2f2; }
+h1 { color: #2c3e50; }
+#chatbox { width: 90%; height: 300px; border: 1px solid #ccc; padding: 10px; overflow-y: scroll; background: #fff; }
+#suggestions { border: 1px solid #ccc; background: #fff; max-height: 150px; overflow-y: auto; display: none; position: absolute; width: calc(80% - 22px); z-index: 10; }
+.suggestion-item { padding: 5px; cursor: pointer; }
+.suggestion-item:hover { background-color: #eee; }
+input[type="text"] { width: 80%; padding: 10px; position: relative; }
+button { padding: 10px 20px; }
+.message { margin: 5px 0; }
+.user { color: blue; }
+.bot { color: green; }
+</style>
+</head>
+<body>
+
+<h1>AI Chatbot - VETA Kipawa ICT</h1>
+<p>Uliza swali lolote kuhusu VETA Kipawa au ICT kwa Kiswahili au English.</p>
+
+<div id="chatbox"></div>
+<div style="position: relative;">
+  <input type="text" id="userInput" placeholder="Andika swali lako hapa...">
+  <div id="suggestions"></div>
+</div>
+<button onclick="ask()">Tuma</button>
+
+<script>
+let veta, ict_topics, faq;
+
+const input = document.getElementById("userInput");
+const suggestionsBox = document.getElementById("suggestions");
+
+// Soma JSON kutoka file
+fetch('veta_ict_data.json')
+  .then(response => response.json())
+  .then(data => {
+    veta = data.veta;
+    ict_topics = data.ict_topics;
+    faq = data.faq;
+  })
+  .catch(err => alert("Faili la JSON halijaweza kusomwa. Hakikisha lina folder sawa na HTML."));
+
+// Smart autocomplete kwa keywords
+input.addEventListener("input", () => {
+  const val = input.value.toLowerCase();
+  suggestionsBox.innerHTML = "";
+  if (!val) {
+    suggestionsBox.style.display = "none";
+    return;
+  }
+
+  const matches = faq
+    .map(item => item.question)
+    .filter(q => val.split(" ").every(word => q.toLowerCase().includes(word)))
+    .slice(0, 5); // max 5 suggestions
+
+  if (matches.length === 0) {
+    suggestionsBox.style.display = "none";
+    return;
+  }
+
+  matches.forEach(match => {
+    const div = document.createElement("div");
+    div.className = "suggestion-item";
+    div.textContent = match;
+    div.onclick = () => {
+      input.value = match;
+      suggestionsBox.style.display = "none";
+      ask();
+    };
+    suggestionsBox.appendChild(div);
+  });
+
+  suggestionsBox.style.display = "block";
+});
+
+// Chatbot logic
+function getResponse(question) {
+  question = question.toLowerCase();
+
+  for (let item of faq) {
+    if (item.question.toLowerCase().includes(question) || question.includes(item.question.toLowerCase())) {
+      return item.answer;
+    }
+  }
+
+  if (question.includes("veta") || question.includes("kipawa")) {
+    if (question.includes("kozi") || question.includes("course") || question.includes("program") || question.includes("masomo")) {
+      return "Kozi zinazotolewa na VETA Kipawa:\n" + veta.courses.map(c => `${c.name} - Level: ${c.level}`).join("\n");
+    } else if (question.includes("mawasiliano") || question.includes("contact") || question.includes("simu") || question.includes("email") || question.includes("website")) {
+      return `Mawasiliano ya VETA Kipawa:\nPhone: ${veta.contact.phone}\nEmail: ${veta.contact.email}\nWebsite: ${veta.contact.website}`;
+    } else if (question.includes("wapi") || question.includes("location") || question.includes("eneo") || question.includes("address") || question.includes("mahali")) {
+      return `${veta.name} ipo eneo la ${veta.location}.`;
+    } else if (question.includes("muda") || question.includes("duration") || question.includes("time") || question.includes("mudawake")) {
+      return "Kozi nyingi za ICT zinaanza na kudumu kati ya miezi 3 hadi miaka 2 kulingana na kiwango (NVA au NTA).";
+    } else if (question.includes("gharama") || question.includes("ada") || question.includes("fees") || question.includes("cost") || question.includes("bei") || question.includes("malipo")) {
+      return "Ada inategemea kozi husika, kwa kawaida huanzia TZS 200,000 kwa short course, TZS 60,000 - 120,000 kwa long course.";
+    } else {
+      return `${veta.name} ipo ${veta.location}. Uliza kuhusu kozi, mawasiliano, ada, au muda wa masomo.`;
+    }
+  }
+
+  if (question.includes("ict")) {
+    for (let topic of ict_topics) {
+      if (topic.topic.toLowerCase().includes(question)) return topic.description;
+    }
+    return ict_topics.map(t => `${t.topic}: ${t.description}`).join("\n");
+  }
+
+  if (["hello","hi","mambo","habari","hey"].some(w => question.includes(w))) {
+    return "Habari! Karibu kwenye Chatbot ya VETA Kipawa ICT.";
+  }
+
+  if (["developer","aliye tengeneza","mtunzi","programmer","created","ally kareem"].some(w => question.includes(w))) {
+    return "Chatbot hii imetengenezwa na Ally Kareem, mwanafunzi wa VETA Kipawa.";
+  }
+
+  return "Samahani, sijui jibu hilo. Uliza kuhusu VETA Kipawa au ICT.";
+}
+
+// Function ya kutuma jibu
+function ask() {
+  const inputValue = input.value.trim();
+  if (!inputValue) return;
+
+  const chatbox = document.getElementById("chatbox");
+
+  const userMsg = document.createElement("div");
+  userMsg.className = "message user";
+  userMsg.textContent = "Wewe: " + inputValue;
+  chatbox.appendChild(userMsg);
+
+  const botMsg = document.createElement("div");
+  botMsg.className = "message bot";
+  botMsg.textContent = "Ndesco bot: " + getResponse(inputValue);
+  chatbox.appendChild(botMsg);
+
+  chatbox.scrollTop = chatbox.scrollHeight;
+  input.value = "";
+  suggestionsBox.style.display = "none";
+}
+
+// Tuma jibu wakati bonyeza Enter
+input.addEventListener("keydown", function(event) {
+  if (event.key === "Enter") {
+    ask();
+  }
+});
+</script>
+
+</body>
+</html>

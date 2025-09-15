@@ -1,0 +1,115 @@
+{
+  "veta": {
+    "name": "VETA Kipawa ICT Centre",
+    "location": "Kipawa, Ilala, Dar es Salaam",
+    "courses": [
+      {"name": "ICT", "level": "NTA 1-3"},
+      {"name": "Electronics", "level": "NVA 1-3"},
+      {"name": "Electrical Installation", "level": "NVA 3"},
+      {"name": "Multimedia and Film Technology", "level": "NTA 3"}
+    ],
+    "contact": {
+      "phone": "+255 22 2843360",
+      "email": "kiict@veta.go.tz",
+      "website": "http://www.veta.go.tz"
+    }
+  },
+  "ict_topics": [
+    {"topic": "Networking", "description": "Networking ni somo la ICT linalohusu kuunganisha kompyuta pamoja ili ziweze kushirikiana data na resources."},
+    {"topic": "Programming", "description": "Programming ni uandishi wa code kwenye lugha kama Python, Java, C++ ili kutengeneza software."},
+    {"topic": "Cybersecurity", "description": "Cybersecurity inahusu kulinda mifumo ya kompyuta dhidi ya mashambulizi kama virusi na hackers."},
+    {"topic": "Hardware", "description": "Hardware ni vifaa vya kompyuta unavyoweza kugusa mfano motherboard, CPU, RAM, hard disk."},
+    {"topic": "Software", "description": "Software ni programu kama Windows, MS Office, au apps kwenye simu."}
+  ],
+
+  "faq": [
+    {"question": "Who created this AI chatbot?", "answer": "This chatbot was developed by Ally Kareem, a student at VETA Kipawa."},
+    {"question": "Nani ametengeneza chatbot hii?", "answer": "Chatbot hii imetengenezwa na Ally Kareem, mwanafunzi wa VETA Kipawa."},
+
+    {"question": "Where is VETA Kipawa?", "answer": "VETA Kipawa is located in Kipawa, Ilala, Dar es Salaam."},
+    {"question": "VETA Kipawa ipo wapi?", "answer": "VETA Kipawa ipo Kipawa, Ilala, Dar es Salaam."},
+
+    {"question": "Which courses are offered at VETA Kipawa?", "answer": "Courses: ICT - NTA 1-3, Electronics - NVA 1-3, Electrical Installation - NVA 3, Multimedia and Film Technology - NTA 3."},
+    {"question": "Kozi gani zinatolewa VETA Kipawa?", "answer": "ICT - NTA 1-3, Electronics - NVA 1-3, Electrical Installation - NVA 3, Multimedia and Film Technology - NTA 3."},
+
+    {"question": "How can I contact VETA Kipawa?", "answer": "Phone: +255 22 2843360, Email: kiict@veta.go.tz, Website: http://www.veta.go.tz"},
+    {"question": "Ninawezaje kuwasiliana na VETA Kipawa?", "answer": "Simu: +255 22 2843360, Baruapepe: kiict@veta.go.tz, Tovuti: http://www.veta.go.tz"},
+
+    {"question": "How long do ICT courses last?", "answer": "Most ICT courses last between 3 months to 2 years depending on the level (NVA or NTA)."},
+    {"question": "Kozi za ICT huchukua muda gani?", "answer": "Kozi nyingi za ICT zinaanza na kudumu kati ya miezi 3 hadi miaka 2 kulingana na kiwango (NVA au NTA)."},
+
+    {"question": "What are the fees for VETA Kipawa courses?", "answer": "Fees vary by course, usually from TZS 200,000 for short courses to TZS 60,000 – 120,000 for long courses."},
+    {"question": "Ada za kozi VETA Kipawa ni kiasi gani?", "answer": "Ada inategemea kozi husika, kwa kawaida huanzia TZS 200,000 kwa short course hadi TZS 60,000 - 120,000 kwa long course."},
+
+    {"question": "What is Networking?", "answer": "Networking is the ICT subject about connecting computers together to share data and resources."},
+    {"question": "Networking ni nini?", "answer": "Networking ni somo la ICT linalohusu kuunganisha kompyuta pamoja ili ziweze kushirikiana data na resources."},
+
+    {"question": "What is Programming?", "answer": "Programming is writing code in languages like Python, Java, and C++ to create software."},
+    {"question": "Programming ni nini?", "answer": "Programming ni uandishi wa code kwenye lugha kama Python, Java, C++ ili kutengeneza software."},
+    {"question": "What is Cybersecurity?", "answer": "Cybersecurity is about protecting computer systems from attacks like viruses and hackers."},
+    {"question": "Cybersecurity ni nini?", "answer": "Cybersecurity inahusu kulinda mifumo ya kompyuta dhidi ya mashambulizi kama virusi na hackers."},
+
+    {"question": "What is Hardware?", "answer": "Hardware refers to the physical parts of a computer like motherboard, CPU, RAM, and hard disk."},
+    {"question": "Hardware ni nini?", "answer": "Hardware ni vifaa vya kompyuta unavyoweza kugusa mfano motherboard, CPU, RAM, hard disk."},
+
+    {"question": "What is Software?", "answer": "Software refers to programs like Windows, MS Office, or mobile apps."},
+    {"question": "Software ni nini?", "answer": "Software ni programu kama Windows, MS Office, au apps kwenye simu."},
+
+    {"question": "Can I study Electronics at VETA Kipawa?", "answer": "Yes, Electronics is available at NVA 1-3."},
+    {"question": "Naweza kusoma Electronics VETA Kipawa?", "answer": "Ndiyo, Electronics inapatikana kwa kiwango cha NVA 1-3."},
+
+    {"question": "Is Multimedia offered at VETA Kipawa?", "answer": "Yes, Multimedia and Film Technology is available at NTA 3."},
+    {"question": "Je, Multimedia inafundishwa VETA Kipawa?", "answer": "Ndiyo, Multimedia and Film Technology inapatikana kwa NTA 3."},
+
+    {"question": "What is NTA?", "answer": "NTA stands for National Technical Awards, a level of technical education in Tanzania."},
+    {"question": "NTA ni nini?", "answer": "NTA ni National Technical Awards, kiwango cha elimu ya ufundi Tanzania."},
+
+    {"question": "What is NVA?", "answer": "NVA stands for National Vocational Awards, a level of vocational education in Tanzania."},
+    {"question": "NVA ni nini?", "answer": "NVA ni National Vocational Awards, kiwango cha elimu ya ufundi Tanzania."},
+
+    {"question": "Where can I find ICT topics?", "answer": "ICT topics include Networking, Programming, Cybersecurity, Hardware, and Software."},
+    {"question": "Ninaweza kupata wapi mada za ICT?", "answer": "Mada za ICT ni Networking, Programming, Cybersecurity, Hardware, na Software."},
+
+    {"question": "Who can enroll in ICT courses?", "answer": "Anyone interested in ICT who meets the requirements can join VETA Kipawa."},
+    {"question": "Nani anaweza kujiunga na kozi za ICT?", "answer": "Wote wanaopenda ICT na wanafunzi wanaokidhi vigezo vya kujiunga na VETA Kipawa."},
+
+    {"question": "Do you provide short courses?", "answer": "Yes, VETA Kipawa offers short courses lasting 3–6 months."},
+    {"question": "Mnatoa short courses?", "answer": "Ndiyo, VETA Kipawa hutoa short courses zinazodumu miezi 3–6."},
+
+    {"question": "Do you provide long courses?", "answer": "Yes, long courses can last up to 2 years depending on the level."},
+    {"question": "Mnatoa long courses?", "answer": "Ndiyo, long courses zinaweza kudumu hadi miaka 2 kulingana na kiwango."},
+
+    {"question": "How can I pay fees?", "answer": "Fees can be paid via bank, mobile money, or at the VETA Kipawa office."},
+    {"question": "Nitalipaje ada?", "answer": "Ada inaweza kulipwa kupitia benki, mobile money, au ofisi ya VETA Kipawa."},
+
+    {"question": "Is this AI free?", "answer": "Yes, this chatbot is free to use."},
+    {"question": "Je, hii AI ni bure?", "answer": "Ndiyo, chatbot hii ni bure kutumia."},
+
+    {"question": "Can I ask about courses?", "answer": "Yes, you can ask about any course offered at VETA Kipawa."},
+    {"question": "Naweza kuuliza kuhusu kozi?", "answer": "Ndiyo, unaweza kuuliza kuhusu kozi zote zinazotolewa na VETA Kipawa."},
+
+    {"question": "Can I ask about fees?", "answer": "Yes, you can ask about course fees."},
+    {"question": "Naweza kuuliza kuhusu ada?", "answer": "Ndiyo, unaweza kuuliza kuhusu ada za kozi mbalimbali."},
+
+    {"question": "Can I ask about duration?", "answer": "Yes, you can ask about the duration of any course."},
+    {"question": "Naweza kuuliza muda wa kozi?", "answer": "Ndiyo, unaweza kuuliza muda wa kozi yoyote."},
+
+    {"question": "What languages are taught in Programming?", "answer": "Python, Java, C++, and some other programming languages."},
+    {"question": "Ni lugha gani zinafundishwa kwenye Programming?", "answer": "Python, Java, C++, na baadhi ya lugha nyingine za programu."},
+
+    {"question": "Can I study Electrical Installation?", "answer": "Yes, Electrical Installation is available at NVA 3."},
+    {"question": "Naweza kusoma Electrical Installation?", "answer": "Ndiyo, Electrical Installation inapatikana kwa NVA 3."},
+
+    {"question": "What is ICT?", "answer": "ICT stands for Information and Communication Technology, involving computers, networks, and digital communication."},
+    {"question": "ICT ni nini?", "answer": "ICT ni Information and Communication Technology, ikihusisha kompyuta, mitandao, na mawasiliano ya kidijitali."},
+
+    {"question": "Can I ask in Kiswahili?", "answer": "Yes, you can ask questions in Kiswahili or English."},
+    {"question": "Naweza kuuliza kwa Kiswahili?", "answer": "Ndiyo, unaweza kuuliza maswali kwa Kiswahili au English."},
+
+    {"question": "Who is Ally Kareem?", "answer": "Ally Kareem is a student at VETA Kipawa, class representative of ICT Level One, and the developer of this chatbot."},
+    {"question": "Ally Kareem ni nani?", "answer": "Ally Kareem ni mwanafunzi wa VETA Kipawa, CR wa ICT Level One na pia ni developer wa chatbot hii."},
+
+    {"question": "Who has access to use this?", "answer": "Anyone can use this AI chatbot."},
+    {"question": "Nani anaweza kutumia hii AI?", "answer": "Yeyote anaweza kutumia hii AI."}
+  ]
+}
